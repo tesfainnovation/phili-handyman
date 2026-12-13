@@ -756,6 +756,38 @@
         grid-template-columns: 1.4fr 0.8fr;
       }
     }
+    html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 640px) {
+  header .brand-sub,
+  header .sub,
+  header small,
+  header p,
+  header nav,
+  header .btn-secondary,
+  header a:not(:first-of-type):not(.btn-primary) {
+    display: none !important;
+  }
+
+  header .brand-title,
+  header .brand-name,
+  header strong,
+  header span {
+    white-space: nowrap;
+    font-size: 16px !important;
+  }
+
+  header .btn,
+  header a.btn-primary,
+  header a[href^="tel"] {
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+    white-space: nowrap;
+  }
+}
   </style>
 </head>
 <body>
