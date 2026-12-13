@@ -1036,7 +1036,7 @@
                   <span class="field-error" id="error-name"></span>
                 </div>
 
-                <div class="form-field">
+               <div class="form-field">
                   <label for="client-phone">Phone Number *</label>
                   <input id="client-phone" name="phone" type="tel" placeholder="(214) 555-0148" required />
                   <span class="field-error" id="error-phone"></span>
@@ -1046,20 +1046,6 @@
                   <label for="client-neighborhood">Neighborhood / Area in Dallas, TX *</label>
                   <input id="client-neighborhood" name="neighborhood" type="text" placeholder="Lakewood, Oak Cliff, etc." required />
                   <span class="field-error" id="error-neighborhood"></span>
-                </div>
-
-<div class="form-field">
-                  <label for="client-service">Service Needed *</label>
-                  <select id="client-service" name="service" required>
-                    <option value="">Select a service...</option>
-                    <option value="Drywall & Wall Repair">Drywall & Wall Repair</option>
-                    <option value="Doors, Locks & Hardware">Doors, Locks & Hardware</option>
-                    <option value="Furniture & Fixture Assembly">Furniture & Fixture Assembly</option>
-                    <option value="Light Fixtures & Switches">Light Fixtures & Switches</option>
-                    <option value="Minor Plumbing & Caulking">Minor Plumbing & Caulking</option>
-                    <option value=", and more">, and more (Custom / Other Repair)</option>
-                  </select>
-                  <span class="field-error" id="error-service"></span>
                   <details class="area-collapse">
                     <summary>View covered Dallas areas &amp; neighborhoods</summary>
                     <ul class="area-list">
@@ -1075,13 +1061,26 @@
                   </details>
                 </div>
 
+                <div class="form-field">
+                  <label for="client-service">Service Needed *</label>
+                  <select id="client-service" name="service" required>
+                    <option value="">Select a service...</option>
+                    <option value="Drywall & Wall Repair">Drywall & Wall Repair</option>
+                    <option value="Doors, Locks & Hardware">Doors, Locks & Hardware</option>
+                    <option value="Furniture & Fixture Assembly">Furniture & Fixture Assembly</option>
+                    <option value="Light Fixtures & Switches">Light Fixtures & Switches</option>
+                    <option value="Minor Plumbing & Caulking">Minor Plumbing & Caulking</option>
+                    <option value=", and more">, and more (Custom / Other Repair)</option>
+                  </select>
+                  <span class="field-error" id="error-service"></span>
+                </div>
+
                 <div class="form-field full-width">
                   <label for="client-notes">Project Details & Notes *</label>
                   <textarea id="client-notes" name="notes" rows="4" placeholder="Describe the repair, item, or room so we can prepare a Free Estimation..." required></textarea>
                   <span class="field-error" id="error-notes"></span>
                 </div>
               </div>
-
               <div class="form-actions">
                 <button type="submit" id="submit-quote-btn" class="btn btn-primary">Get My Free Quote</button>
                 <button type="button" id="demo-quote-btn" class="btn btn-secondary">Test Demo Submission</button>
