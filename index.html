@@ -1042,23 +1042,22 @@
                   <span class="field-error" id="error-phone"></span>
                 </div>
 
-                <div class="form-field">
-                  <label for="client-neighborhood">Neighborhood / Area in Dallas, TX *</label>
-                  <input id="client-neighborhood" name="neighborhood" type="text" placeholder="Lakewood, Oak Cliff, etc." required />
+  <div class="form-field">
+                  <label for="client-neighborhood-select">Neighborhood / Area in Dallas, TX *</label>
+                  <select id="client-neighborhood-select" aria-label="Select a Dallas neighborhood or area">
+                    <option value="">Select a Dallas area...</option>
+                    <option value="Lakewood">Lakewood</option>
+                    <option value="Oak Cliff">Oak Cliff</option>
+                    <option value="East Dallas">East Dallas</option>
+                    <option value="Lake Highlands">Lake Highlands</option>
+                    <option value="Bishop Arts">Bishop Arts</option>
+                    <option value="Preston Hollow">Preston Hollow</option>
+                    <option value="Uptown / Knox-Henderson">Uptown / Knox-Henderson</option>
+                    <option value="Park Cities">Park Cities</option>
+                    <option value="Other">Other (Type below)</option>
+                  </select>
+                  <input id="client-neighborhood" name="neighborhood" type="text" placeholder="Or type neighborhood (e.g., Lakewood, Oak Cliff)" required style="margin-top: 8px;" />
                   <span class="field-error" id="error-neighborhood"></span>
-                  <details class="area-collapse">
-                    <summary>View covered Dallas areas &amp; neighborhoods</summary>
-                    <ul class="area-list">
-                      <li>Lakewood</li>
-                      <li>Oak Cliff</li>
-                      <li>East Dallas</li>
-                      <li>Lake Highlands</li>
-                      <li>Bishop Arts</li>
-                      <li>Preston Hollow</li>
-                      <li>Uptown / Knox-Henderson</li>
-                      <li>Park Cities</li>
-                    </ul>
-                  </details>
                 </div>
 
                 <div class="form-field">
@@ -1414,6 +1413,19 @@ if (form) {
         });
       }
     })();
+  const neighborhoodSelect = document.getElementById("client-neighborhood-select");
+  const neighborhoodInput = document.getElementById("client-neighborhood");
+
+  if (neighborhoodSelect && neighborhoodInput) {
+    neighborhoodSelect.addEventListener("change", function () {
+      if (this.value === "Other") {
+        neighborhoodInput.value = "";
+        neighborhoodInput.focus();
+      } else if (this.value) {
+        neighborhoodInput.value = this.value;
+      }
+    });
+  }
   </script>
 </body>
 </html>
