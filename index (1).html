@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phili Handyman | Dallas, TX — Free Estimation &amp; Reliable Home Repairs</title>
+  <style>
+    :root {
+      --bg-canvas: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-accent-soft: #fff7ed;
+      --ink-primary: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #64748b;
+      --border-light: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --accent-ring: rgba(234, 88, 12, 0.22);
+      --navy: #1e293b;
+      --success-bg: #f0fdf4;
+      --success-border: #86efac;
+      --success-ink: #14532d;
+      --error-bg: #fef2f2;
+      --error-border: #fca5a5;
+      --error-ink: #991b1b;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --container-max: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink-primary);
+      background-color: var(--bg-canvas);
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.04em;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      display: block;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ink-primary);
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.2;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease, box-shadow 0.16s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 8px var(--accent-ring);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-subtle);
+      border-color: var(--ink-muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 32px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-accent-soft);
+      border: 1px solid #fed7aa;
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--ink-primary);
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.12;
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3.5vw, 34px);
+      line-height: 1.2;
+      font-weight: 750;
+    }
+
+    h3 {
+      font-size: 18px;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    .lead {
+      margin: 14px 0 0;
+      font-size: 17px;
+      color: var(--ink-secondary);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .hero-main {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .free-est-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .free-est-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fb923c;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .mini-stat {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .mini-stat strong {
+      display: block;
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+
+    .mini-stat span {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .workshop-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .workbench-diagram {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .workbench-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .tool-chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tool-chip {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--ink-primary);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .checklist {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .check-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--bg-accent-soft);
+      color: var(--accent-hover);
+      font-weight: 800;
+      font-size: 12px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .service-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .service-num {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-hover);
+      background: var(--bg-accent-soft);
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      margin: 8px 0 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .service-card.more-card {
+      background: var(--bg-accent-soft);
+      border: 1px dashed var(--accent);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .inline-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent-hover);
+    }
+
+    .inline-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Service Area */
+    .area-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .area-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .area-item {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+    }
+
+    .area-item strong {
+      display: block;
+      font-size: 15px;
+      color: var(--ink-primary);
+    }
+
+    .area-item span {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .area-tag {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border-light);
+    }
+
+    .area-footer-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    /* How It Works */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .step-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .step-card p {
+      margin: 8px 0 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .steps-cta {
+      margin-top: 24px;
+    }
+
+    /* Quote Form */
+    .quote-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .quote-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-field label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      font-family: inherit;
+      font-size: 15px;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-ring);
+      outline: none;
+    }
+
+    .field-error {
+      min-height: 18px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--error-ink);
+    }
+
+    .form-alert {
+      display: none;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 600;
+      background: var(--error-bg);
+      border: 1px solid var(--error-border);
+      color: var(--error-ink);
+    }
+
+    .form-alert.is-visible {
+      display: block;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .confirmation-card {
+      display: none;
+      background: var(--success-bg);
+      border: 2px solid var(--success-border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      color: var(--success-ink);
+    }
+
+    .confirmation-card.is-visible {
+      display: block;
+    }
+
+    .confirmation-card h3 {
+      color: var(--success-ink);
+      margin-bottom: 6px;
+    }
+
+    .confirmation-summary {
+      margin: 14px 0 18px;
+      padding: 14px;
+      background: #ffffff;
+      border: 1px solid #bbf7d0;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--ink-primary);
+      display: grid;
+      gap: 6px;
+    }
+
+    .quote-side {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quote-side h3 {
+      margin-bottom: 10px;
+    }
+
+    .quote-side p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .meta-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-light);
+      padding: 40px 0 28px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 10px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 18px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    @media (min-width: 640px) {
+      .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-field.full-width {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (min-width: 860px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.9fr;
+      }
+
+      .quote-layout {
+        grid-template-columns: 1.4fr 0.8fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Phili Handyman Home">
+        <span class="brand-badge" aria-hidden="true">PH</span>
+        <span>
+          <span class="brand-name">Phili Handyman</span>
+          <span class="brand-sub">Dallas, TX &bull; Free Estimation</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#service-area">Service Area</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#quote-form">Free Quote</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+12145550194" class="btn btn-secondary">Call Now</a>
+        <a href="#quote-form" class="btn btn-primary">Get a Free Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <div class="free-est-pill">
+            <span class="free-est-dot" aria-hidden="true"></span>
+            Free Estimation &bull; Upfront Scope in Dallas, TX
+          </div>
+          <h1>Dependable Handyman Repairs Across Dallas, TX</h1>
+          <p class="lead">
+            Clean workmanship, clear communication, and practical home repairs done right the first time.
+            Every job starts with a <strong>Free Estimation</strong> so you know what to expect before work begins.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#quote-form" class="btn btn-primary">Get a Free Quote</a>
+            <a href="tel:+12145550194" class="btn btn-secondary">Call Now</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="mini-stat">
+              <strong>Free Estimation</strong>
+              <span>Clear quotes with zero guesswork</span>
+            </div>
+            <div class="mini-stat">
+              <strong>Dallas, TX Local</strong>
+              <span>Prompt arrival &amp; tidy cleanup</span>
+            </div>
+            <div class="mini-stat">
+              <strong>Everyday Repairs</strong>
+              <span>Punch lists to fixture swaps</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="workshop-card" aria-label="Workshop Ready Overview">
+          <div>
+            <span class="eyebrow">Workshop Ready</span>
+            <h2>Organized, Prepared &amp; Respectful of Your Home</h2>
+            <p class="lead" style="font-size: 15px; margin-top: 8px;">
+              Equipped for routine maintenance, assembly, and repairs with floor protection and clean finish work.
+            </p>
+          </div>
+
+          <div class="workbench-diagram">
+            <div class="workbench-top">
+              <span>Truck &amp; Tool Bench</span>
+              <span>Dallas, TX</span>
+            </div>
+            <div class="tool-chip-list">
+              <span class="tool-chip">Level &amp; Laser</span>
+              <span class="tool-chip">Stud &amp; Circuit Finder</span>
+              <span class="tool-chip">Precision Drivers</span>
+              <span class="tool-chip">Drywall &amp; Trim Kit</span>
+              <span class="tool-chip">Drop Cloths &amp; Vac</span>
+            </div>
+          </div>
+
+          <ul class="checklist">
+            <li>
+              <span class="check-mark" aria-hidden="true">&#10003;</span>
+              <span><strong>Free Estimation</strong> before committing to repair work</span>
+            </li>
+            <li>
+              <span class="check-mark" aria-hidden="true">&#10003;</span>
+              <span>Straightforward updates on arrival windows and parts</span>
+            </li>
+            <li>
+              <span class="check-mark" aria-hidden="true">&#10003;</span>
+              <span>Workspace left clean when the task is wrapped up</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Services</span>
+          <h2>Practical Handyman Services for Dallas Homes</h2>
+          <p class="lead">
+            Six core repair categories to clear out your to-do list—plus extra odd jobs whenever you need a hand.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <h3>Drywall &amp; Wall Repair</h3>
+            <p>Patching holes, fixing dings, smoothing tape seams, and prepping surfaces ready for clean paint.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>Doors, Locks &amp; Hardware</h3>
+            <p>Aligning sticking doors, replacing hinges, installing deadbolts, handlesets, and cabinet pulls.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>Furniture &amp; Fixture Assembly</h3>
+            <p>Assembling flat-pack furniture, shelving units, curtain rods, blinds, and wall-mounted storage.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">04</span>
+            <h3>Light Fixtures &amp; Switches</h3>
+            <p>Swapping light fixtures, ceiling fans, dimmers, outlets, and faceplates cleanly and safely.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">05</span>
+            <h3>Minor Plumbing &amp; Caulking</h3>
+            <p>Replacing faucets, showerheads, supply lines, P-traps, and refreshing worn tub or sink caulk.</p>
+          </article>
+
+          <article class="service-card more-card">
+            <div>
+              <span class="service-num">06 &bull; Extra</span>
+              <h3>, and more</h3>
+              <p>
+                Have a custom punch list, TV mount, weatherstripping, or miscellaneous home repair in Dallas, TX?
+                Ask during your Free Estimation.
+              </p>
+            </div>
+            <a href="#quote-form" class="inline-link">Request a Free Quote for Your Project &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area Section -->
+    <section id="service-area">
+      <div class="container">
+        <div class="area-panel">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="eyebrow">Service Area</span>
+            <h2>Serving Dallas, TX &amp; Surrounding Neighborhoods</h2>
+            <p class="lead">
+              Local, reliable scheduling across Dallas with a Free Estimation before work starts.
+            </p>
+          </div>
+
+          <div class="area-grid">
+            <div class="area-item">
+              <strong>East Dallas &amp; Lakewood</strong>
+              <span>Home repairs, trim &amp; punch lists</span>
+            </div>
+            <div class="area-item">
+              <strong>Lake Highlands</strong>
+              <span>Fixtures, hardware &amp; drywall</span>
+            </div>
+            <div class="area-item">
+              <strong>Oak Cliff &amp; Bishop Arts</strong>
+              <span>Doors, assembly &amp; upkeep</span>
+            </div>
+            <div class="area-item">
+              <strong>Uptown &amp; Central Dallas</strong>
+              <span>Condos, townhomes &amp; installations</span>
+            </div>
+          </div>
+
+          <div class="tag-row" aria-label="Additional Dallas Areas">
+            <span class="area-tag">Dallas, TX</span>
+            <span class="area-tag">Lower Greenville</span>
+            <span class="area-tag">M Streets</span>
+            <span class="area-tag">Preston Hollow</span>
+            <span class="area-tag"> Kessler Park</span>
+            <span class="area-tag">White Rock</span>
+          </div>
+
+          <div class="area-footer-bar">
+            <span style="font-size: 14px; font-weight: 600; color: var(--ink-secondary);">
+              Not sure if your street is covered? Reach out for a quick check and Free Estimation.
+            </span>
+            <a href="#quote-form" class="btn btn-primary">Check Availability &amp; Get Free Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">How It Works</span>
+          <h2>Simple Three-Step Process</h2>
+          <p class="lead">
+            Clear steps from your first message to a finished home repair.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-badge">1</span>
+            <h3>Request Free Estimation</h3>
+            <p>Share what needs fixing in Dallas, TX using the quote form or by giving a quick call.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-badge">2</span>
+            <h3>Review Scope &amp; Quote</h3>
+            <p>We confirm the details, materials, and transparent estimate before starting any work.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-badge">3</span>
+            <h3>Clean, Reliable Completion</h3>
+            <p>Your repair or installation is completed carefully, with a tidy cleanup when finished.</p>
+          </div>
+        </div>
+
+        <div class="steps-cta">
+          <a href="#quote-form" class="btn btn-primary">Start Your Free Estimation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section id="quote-form">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Free Quote &amp; Estimate</span>
+          <h2>Request Your Free Estimation</h2>
+          <p class="lead">
+            Tell us a few quick details about your project in Dallas, TX and we will follow up with an estimate.
+          </p>
+        </div>
+
+        <div class="quote-layout">
+          <div class="quote-card">
+            <div id="form-alert" class="form-alert" role="alert" aria-live="polite"></div>
+
+            <form id="handyman-quote-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="client-name">Your Name *</label>
+                  <input id="client-name" name="name" type="text" placeholder="Jordan Taylor" required />
+                  <span class="field-error" id="error-name"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="client-phone">Phone Number *</label>
+                  <input id="client-phone" name="phone" type="tel" placeholder="(214) 555-0148" required />
+                  <span class="field-error" id="error-phone"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="client-neighborhood">Neighborhood / Area in Dallas, TX *</label>
+                  <input id="client-neighborhood" name="neighborhood" type="text" placeholder="Lakewood, Oak Cliff, etc." required />
+                  <span class="field-error" id="error-neighborhood"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="client-service">Service Needed *</label>
+                  <select id="client-service" name="service" required>
+                    <option value="">Select a service...</option>
+                    <option value="Drywall & Wall Repair">Drywall &amp; Wall Repair</option>
+                    <option value="Doors, Locks & Hardware">Doors, Locks &amp; Hardware</option>
+                    <option value="Furniture & Fixture Assembly">Furniture &amp; Fixture Assembly</option>
+                    <option value="Light Fixtures & Switches">Light Fixtures &amp; Switches</option>
+                    <option value="Minor Plumbing & Caulking">Minor Plumbing &amp; Caulking</option>
+                    <option value=", and more">, and more (Custom / Other Repair)</option>
+                  </select>
+                  <span class="field-error" id="error-service"></span>
+                </div>
+
+                <div class="form-field full-width">
+                  <label for="client-notes">Project Details &amp; Notes *</label>
+                  <textarea id="client-notes" name="notes" rows="4" placeholder="Describe the repair, item, or room so we can prepare a Free Estimation..." required></textarea>
+                  <span class="field-error" id="error-notes"></span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="submit-quote-btn" class="btn btn-primary">Get My Free Quote</button>
+                <button type="button" id="demo-quote-btn" class="btn btn-secondary">Test Demo Submission</button>
+              </div>
+            </form>
+
+            <div id="quote-confirmation" class="confirmation-card" role="status" aria-live="polite">
+              <h3>Free Estimation Request Received</h3>
+              <p id="confirmation-status-text" style="margin: 0; font-size: 14px;">
+                Thank you! Your request has been recorded locally for Phili Handyman in Dallas, TX.
+              </p>
+              <div id="confirmation-summary" class="confirmation-summary"></div>
+              <button type="button" id="reset-quote-btn" class="btn btn-secondary">Submit Another Quote</button>
+            </div>
+          </div>
+
+          <aside class="quote-side">
+            <h3>Direct &amp; Local Support</h3>
+            <p>
+              <strong>Phili Handyman</strong> serves homeowners and property managers across <strong>Dallas, TX</strong> with a <strong>Free Estimation</strong> before work starts.
+            </p>
+            <p>
+              Phone: <a href="tel:+12145550194" style="font-weight: 700; color: var(--accent-hover);">(214) 555-0194</a><br />
+              Email: <span style="font-weight: 600;">estimates@pilihandyman.example</span>
+            </p>
+            <div class="meta-note">
+              <strong>Integration Hook:</strong> Configure <code>window.PHILI_HANDYMAN_WEBHOOK_URL</code> to send quote submissions to your endpoint for the <code>Handyman_Clients</code> sheet. When unset, submissions display an instant local confirmation card.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 10px;">
+            <span class="brand-badge" aria-hidden="true">PH</span>
+            <span>
+              <span class="brand-name">Phili Handyman</span>
+              <span class="brand-sub">Dallas, TX</span>
+            </span>
+          </div>
+          <p style="margin: 0; font-size: 14px; color: var(--ink-secondary);">
+            Clean, reliable handyman repairs in Dallas, TX with a Free Estimation on every project.
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#service-area">Service Area</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#quote-form">Free Quote Form</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact &amp; Area</h3>
+          <ul class="footer-links">
+            <li>Dallas, TX &amp; Nearby Neighborhoods</li>
+            <li><a href="tel:+12145550194">(214) 555-0194</a></li>
+            <li>estimates@pilihandyman.example</li>
+            <li>Free Estimation Available</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Phili Handyman. All rights reserved.</span>
+        <span>Bright Workshop Single-Page Edition &bull; Dallas, TX</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      const form = document.getElementById("handyman-quote-form");
+      const alertBox = document.getElementById("form-alert");
+      const confirmationBox = document.getElementById("quote-confirmation");
+      const confirmationStatusText = document.getElementById("confirmation-status-text");
+      const confirmationSummary = document.getElementById("confirmation-summary");
+      const resetBtn = document.getElementById("reset-quote-btn");
+      const demoBtn = document.getElementById("demo-quote-btn");
+      const submitBtn = document.getElementById("submit-quote-btn");
+
+      const fields = {
+        name: {
+          input: document.getElementById("client-name"),
+          error: document.getElementById("error-name"),
+          label: "Your Name"
+        },
+        phone: {
+          input: document.getElementById("client-phone"),
+          error: document.getElementById("error-phone"),
+          label: "Phone Number"
+        },
+        neighborhood: {
+          input: document.getElementById("client-neighborhood"),
+          error: document.getElementById("error-neighborhood"),
+          label: "Neighborhood / Area in Dallas, TX"
+        },
+        service: {
+          input: document.getElementById("client-service"),
+          error: document.getElementById("error-service"),
+          label: "Service Needed"
+        },
+        notes: {
+          input: document.getElementById("client-notes"),
+          error: document.getElementById("error-notes"),
+          label: "Project Details & Notes"
+        }
+      };
+
+      function clearErrors() {
+        if (alertBox) {
+          alertBox.textContent = "";
+          alertBox.classList.remove("is-visible");
+        }
+        Object.values(fields).forEach(function (item) {
+          if (item.error) {
+            item.error.textContent = "";
+          }
+          if (item.input) {
+            item.input.setAttribute("aria-invalid", "false");
+          }
+        });
+      }
+
+      function validateForm() {
+        clearErrors();
+        let firstInvalid = null;
+        let isValid = true;
+
+        Object.entries(fields).forEach(function ([key, item]) {
+          const val = item.input ? item.input.value.trim() : "";
+          if (!val) {
+            isValid = false;
+            if (!firstInvalid) {
+              firstInvalid = item.input;
+            }
+            if (item.input) {
+              item.input.setAttribute("aria-invalid", "true");
+            }
+            if (item.error) {
+              item.error.textContent = "Please enter " + item.label + ".";
+            }
+          } else if (key === "phone") {
+            const digitsOnly = val.replace(/\D/g, "");
+            if (digitsOnly.length < 7) {
+              isValid = false;
+              if (!firstInvalid) {
+                firstInvalid = item.input;
+              }
+              if (item.input) {
+                item.input.setAttribute("aria-invalid", "true");
+              }
+              if (item.error) {
+                item.error.textContent = "Please enter a valid phone number.";
+              }
+            }
+          }
+        });
+
+        if (!isValid && alertBox) {
+          alertBox.textContent = "Please complete all required fields highlighted below before submitting.";
+          alertBox.classList.add("is-visible");
+          if (firstInvalid && typeof firstInvalid.focus === "function") {
+            firstInvalid.focus();
+          }
+        }
+
+        return isValid;
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      async function showConfirmation(data, deliveryMode) {
+        if (confirmationSummary) {
+          confirmationSummary.innerHTML =
+            "<div><strong>Name:</strong> " + escapeHtml(data.name) + "</div>" +
+            "<div><strong>Phone:</strong> " + escapeHtml(data.phone) + "</div>" +
+            "<div><strong>Dallas, TX Area:</strong> " + escapeHtml(data.neighborhood) + "</div>" +
+            "<div><strong>Service Needed:</strong> " + escapeHtml(data.service) + "</div>" +
+            "<div><strong>Project Notes:</strong> " + escapeHtml(data.notes) + "</div>" +
+            "<div><strong>Target Sheet / Store:</strong> " + escapeHtml(data.targetSheet) + "</div>";
+        }
+
+        if (confirmationStatusText) {
+          if (deliveryMode === "webhook-sent") {
+            confirmationStatusText.textContent =
+              "Thank you! Your Free Estimation request was sent to your webhook endpoint for Handyman_Clients.";
+          } else if (deliveryMode === "webhook-fallback") {
+            confirmationStatusText.textContent =
+              "Thank you! A webhook attempt was made, and your request summary is confirmed locally below.";
+          } else {
+            confirmationStatusText.textContent =
+              "Thank you! No webhook URL is configured yet, so your Free Estimation request is shown in local confirmation mode.";
+          }
+        }
+
+        if (form) {
+          form.style.display = "none";
+        }
+        if (confirmationBox) {
+          confirmationBox.classList.add("is-visible");
+          try {
+            confirmationBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          } catch (e) {
+            confirmationBox.scrollIntoView();
+          }
+        }
+      }
+
+      async function handleSubmission(payload) {
+        const webhookUrl =
+          typeof window.PHILI_HANDYMAN_WEBHOOK_URL === "string"
+            ? window.PHILI_HANDYMAN_WEBHOOK_URL.trim()
+            : "";
+
+        if (!webhookUrl) {
+          await showConfirmation(payload, "local-fallback");
+          return;
+        }
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Sending...";
+        }
+
+        try {
+          const response = await fetch(webhookUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          if (response.ok) {
+            await showConfirmation(payload, "webhook-sent");
+          } else {
+            await showConfirmation(payload, "webhook-fallback");
+          }
+        } catch (err) {
+          await showConfirmation(payload, "webhook-fallback");
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Get My Free Quote";
+          }
+        }
+      }
+
+      if (form) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          if (!validateForm()) {
+            return;
+          }
+
+          const payload = {
+            business: "Phili Handyman",
+            city: "Dallas, TX",
+            targetSheet: "Handyman_Clients",
+            submittedAt: new Date().toISOString(),
+            name: fields.name.input.value.trim(),
+            phone: fields.phone.input.value.trim(),
+            neighborhood: fields.neighborhood.input.value.trim(),
+            service: fields.service.input.value.trim(),
+            notes: fields.notes.input.value.trim()
+          };
+
+          handleSubmission(payload);
+        });
+      }
+
+      if (demoBtn) {
+        demoBtn.addEventListener("click", function () {
+          clearErrors();
+          const samplePayload = {
+            business: "Phili Handyman",
+            city: "Dallas, TX",
+            targetSheet: "Handyman_Clients",
+            submittedAt: new Date().toISOString(),
+            name: "Alex Morgan (Demo)",
+            phone: "(214) 555-0182",
+            neighborhood: "Lakewood, Dallas, TX",
+            service: "Drywall & Wall Repair",
+            notes: "Patch two small anchor holes in hallway and align pantry door latch. Free Estimation requested."
+          };
+
+          if (fields.name.input) fields.name.input.value = samplePayload.name;
+          if (fields.phone.input) fields.phone.input.value = samplePayload.phone;
+          if (fields.neighborhood.input) fields.neighborhood.input.value = samplePayload.neighborhood;
+          if (fields.service.input) fields.service.input.value = samplePayload.service;
+          if (fields.notes.input) fields.notes.input.value = samplePayload.notes;
+
+          handleSubmission(samplePayload);
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+          clearErrors();
+          if (form) {
+            form.reset();
+            form.style.display = "block";
+          }
+          if (confirmationBox) {
+            confirmationBox.classList.remove("is-visible");
+          }
+          if (fields.name.input && typeof fields.name.input.focus === "function") {
+            fields.name.input.focus();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
