@@ -1335,26 +1335,29 @@
         }
       }
 
-      if (form) {
+if (form) {
         form.addEventListener("submit", function (event) {
           event.preventDefault();
           if (!validateForm()) {
             return;
           }
 
-          const payload = {
-            business: "Phili Handyman",
-            city: "Dallas, TX",
-            targetSheet: "Handyman_Clients",
-            submittedAt: new Date().toISOString(),
-            name: fields.name.input.value.trim(),
-            phone: fields.phone.input.value.trim(),
-            neighborhood: fields.neighborhood.input.value.trim(),
-            service: fields.service.input.value.trim(),
-            notes: fields.notes.input.value.trim()
-          };
+          if (typeof handleSubmission === "function") {
+            const payload = {
+              business: "Phili Handyman",
+              city: "Dallas, TX",
+              targetSheet: "Handyman_Clients",
+              submittedAt: new Date().toISOString(),
+              name: fields.name.input.value.trim(),
+              phone: fields.phone.input.value.trim(),
+              neighborhood: fields.neighborhood.input.value.trim(),
+              service: fields.service.input.value.trim(),
+              notes: fields.notes.input.value.trim()
+            };
+            handleSubmission(payload);
+          }
 
-          handleSubmission(payload);
+          form.submit();
         });
       }
 
